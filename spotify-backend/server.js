@@ -6,7 +6,7 @@ import connectDB from "./src/config/mongodb.js";
 import songRouter from "./src/routes/songRoute.js";
 import albumRouter from "./src/routes/albumRoute.js";
 
-// app config
+// app config code
 const app = express()
 const port = process.env.PORT || 4000
 connectCloudinary()
